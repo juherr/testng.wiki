@@ -1,1 +1,3 @@
 Welcome to the testng wiki!
+
+TestNG is a unit testing framework for the Java programming language inspired from JUnit and NUnit. The design goal of TestNG is to facilitate all kinds of tests: unit, functional, end-to-end, integration, etc., with more powerful and easier-to-use functionalities.
