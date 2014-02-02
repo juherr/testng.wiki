@@ -13,3 +13,9 @@ TestNG is a unit testing framework for the Java programming language inspired fr
 - Distributed testing: allows distribution of tests on slave machines.
 
 [[Documentation|http://testng.org/doc/documentation-main.html]]
+
+## Discussions
+
+Can anyone provide links to a road map for TestNG, and some release notes or feature introduction to the 6.8.x? Thanks. 
+
+[More...](https://github.com/cbeust/testng/wiki/Discussions)
